@@ -915,7 +915,7 @@
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85709-15-Minute-Art-Watercolour-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1771594873</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85709-15-Minute-Art-Watercolour-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1771594873</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>16.99 GBP</g:price>
 
       <g:shipping>
@@ -7429,7 +7429,7 @@ Ground sheet: 100% Polyethylene
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85718-Bird-Spotting-Game-4-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772028114</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85718-Bird-Spotting-Game-5-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772028114</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>12.99 GBP</g:price>
 
       <g:shipping>
@@ -20175,7 +20175,7 @@ Lining 100% Cotton</g:material>
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85834-Kids-Pink-and-Red-Christmas-Socks-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1790609221</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>2.49 GBP</g:price>
 
       <g:shipping>
@@ -43991,60 +43991,6 @@ Backing: 100% Polypropylene</g:material>
     </item>
   
     <item>
-      <g:id>CR85072</g:id>
-      <g:item_group_id>15477890220407</g:item_group_id>
-      <g:title>Highland Cow Duo Tea Towels</g:title>
-      <g:description>Sometimes a kitchen just needs a bit more moo-d. This cheerful tea towel duo brings Highland cow charm to everyday washing‑up and baking moments. One towel features repeating cow illustrations, while the other shows a close‑up, shaggy‑fringed design.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/highland-cow-tea-towel-duo?variant=57087323570551</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85072-Highland-Cow-Duo-Tea-Towels-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1778683603</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>4.99 GBP</g:price>
-      <g:sale_price>3.49 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5023674247781</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Tea Towel</g:product_type>
-      <g:color>beige</g:color>
-
-      <g:size>2</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-      <g:product_width>48 cm </g:product_width>
-
-      <g:product_height>74 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>CX86167</g:id>
       <g:item_group_id>15513778356599</g:item_group_id>
       <g:title>Highland Cow Ear Muffs</g:title>
@@ -48213,7 +48159,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CW81787</g:id>
       <g:item_group_id>9520998089021</g:item_group_id>
       <g:google_product_category>5838</g:google_product_category>
@@ -48266,7 +48212,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CW81788</g:id>
       <g:item_group_id>9520998515005</g:item_group_id>
       <g:google_product_category>5838</g:google_product_category>
@@ -53457,7 +53403,7 @@ Backing: 100% Polypropylene</g:material>
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85520-Meg-Hawkins-Mouse-Candle-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1771845743</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>11.99 GBP</g:price>
 
       <g:shipping>
@@ -64142,7 +64088,7 @@ Silicone</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX81330-Premier-Timelights-MultiAction-Battery-100-LEDs-Warm-White-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1734682950</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>4.99 GBP</g:price>
 
       <g:shipping>
@@ -72103,7 +72049,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Race For Life</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>RC80369</g:id>
       <g:item_group_id>9521146331453</g:item_group_id>
       <g:google_product_category>212</g:google_product_category>
@@ -72481,7 +72427,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Race For Life</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>RC80381</g:id>
       <g:item_group_id>9521147085117</g:item_group_id>
       <g:google_product_category>212</g:google_product_category>
@@ -105126,7 +105072,7 @@ LED
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/SN84907-Bunny-Flower-Toy-Online-Shop-Cancer-Research-UK_1024x1024.jpg?v=1770144247</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>9.99 GBP</g:price>
       <g:sale_price>4.99 GBP</g:sale_price>
 
@@ -105482,60 +105428,6 @@ LED
 
 
       <g:gender>male</g:gender>
-
-
-
-
-
-      <g:custom_label_0>Stand Up To Cancer</g:custom_label_0>
-      <g:custom_label_1>Stand Up To Cancer</g:custom_label_1>
-      <g:custom_label_2>Clothing</g:custom_label_2>
-      <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>SU81078</g:id>
-      <g:item_group_id>14933584544119</g:item_group_id>
-      <g:title>Stand Up To Cancer Animal Print Ladies Wellington Socks</g:title>
-      <g:description>Perfect for a country walk with the dog, jobs in the garden, or just Standing Up To Cancer, keep your feet warm with these wellie socks. Animal print design, exclusive to Stand Up To Cancer. Features:  1 pair ladies wellie socks, One size: 4-7 , </g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/stand-up-to-cancer-animal-print-ladies-wellington-socks?variant=55037032759671</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/SU81078-SUTC-Wellie-Socks-Online-Shop-Cancer-Research-UK_1024x1024.jpg?v=1741952462</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.99 GBP</g:price>
-      <g:sale_price>1.39 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-
-      <g:mpn>SU81078</g:mpn>
-
-      <g:brand>Stand Up To Cancer</g:brand>
-      <g:product_type>Socks</g:product_type>
-      <g:color>Grey/Black/Red</g:color>
-
-      <g:size>3</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-      <g:age_group>adult</g:age_group>
-
-      <g:gender>female</g:gender>
 
 
 
@@ -107863,7 +107755,7 @@ LED
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR82851YELLOW-Multi-Stripe-Outdoor-Rug-Lifestyle-square-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1747386564</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>9.99 GBP</g:price>
       <g:sale_price>4.99 GBP</g:sale_price>
 
@@ -107971,7 +107863,7 @@ LED
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR82851NAVY-Navy-White-Stripe-Design-Outdoor-Rug-Lifestyle-square-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1747386564</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>9.99 GBP</g:price>
       <g:sale_price>4.99 GBP</g:sale_price>
 
@@ -108079,7 +107971,7 @@ LED
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR73905-Tan-Stripe-Outdoor-Rug-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1747386564</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>9.99 GBP</g:price>
       <g:sale_price>4.99 GBP</g:sale_price>
 
@@ -108444,7 +108336,7 @@ LED
       <g:custom_label_4>Cancer Care</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>LW31909</g:id>
       <g:item_group_id>9521335599421</g:item_group_id>
       <g:google_product_category>95</g:google_product_category>
@@ -108547,7 +108439,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>SU32286</g:id>
       <g:item_group_id>9521336353085</g:item_group_id>
       <g:google_product_category>2169</g:google_product_category>
@@ -111962,65 +111854,6 @@ LED
       <g:custom_label_1>Virtual Gifts</g:custom_label_1>
       <g:custom_label_2>Virtual Gifts Restricted Prostate</g:custom_label_2>
       <g:custom_label_4>Digital Products</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>SU32292</g:id>
-      <g:item_group_id>9520930292029</g:item_group_id>
-      <g:google_product_category>4257</g:google_product_category>
-      <g:title>The Great Stand Up To Cancer Bake Off 2022 Star Baker Tea Towels - Pack of 3</g:title>
-      <g:description>Planning to whip up a storm in the kitchen? Keep it spick and span with this set of three The Great Stand up to Cancer Bake Off Star Baker tea towels. Star Baker® and Bake Off® are the registered trademarks of Love Productions Limited. The Great British Bake Off®. © Love Productions 2022.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/great-stand-up-to-cancer-bake-off-2022-star-baker-tea-towels?variant=49003918688573</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/SU32292-Stand-Up-To-Cancer-Bake-Off-2022-Towels-Cancer-Research-UK-Online-Shop_3f29a452-d1c2-4d5a-bcb4-cc2048110343_1024x1024.jpg?v=1719229827</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CRUK_Products_02_01_22_0020RE-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1719405305</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CRUK_Products_02_01_22_0024RE-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1719405306</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CRUK_Products_02_01_22_0025RE-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1719405306</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CRUK_Products_02_01_22_0027RE-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1719405306</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>7.99 GBP</g:price>
-      <g:sale_price>3.49 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5023674205040</g:gtin>
-
-
-      <g:brand>Stand Up To Cancer</g:brand>
-      <g:product_type>Tea Towel</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-      <g:material>100% cotton</g:material>
-
-
-      <g:product_width>74 cm </g:product_width>
-
-      <g:product_height>48 cm </g:product_height>
-
-      <g:custom_label_0>Stand Up To Cancer</g:custom_label_0>
-      <g:custom_label_1>Bake Off</g:custom_label_1>
-      <g:custom_label_2>Bake Off</g:custom_label_2>
-      <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
     <item>
