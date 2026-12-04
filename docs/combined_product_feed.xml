@@ -3184,6 +3184,7 @@ Ground sheet: 100% Polyethylene
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
       <g:price>3.99 GBP</g:price>
+      <g:sale_price>2.79 GBP</g:sale_price>
 
       <g:shipping>
         <g:country>GB</g:country>
@@ -3238,7 +3239,7 @@ Ground sheet: 100% Polyethylene
 
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>3.99 GBP</g:price>
+      <g:price>2.79 GBP</g:price>
 
       <g:shipping>
         <g:country>GB</g:country>
@@ -5490,108 +5491,6 @@ Ground sheet: 100% Polyethylene
       <g:custom_label_0>General Merchandise</g:custom_label_0>
       <g:custom_label_1>General Merchandise</g:custom_label_1>
       <g:custom_label_2>Clothing</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85179</g:id>
-      <g:item_group_id>15018125721975</g:item_group_id>
-      <g:title>Bee Print Breakfast Mug - Green</g:title>
-      <g:description>Embrace your mornings with our charming Bee Breakfast Mug, designed to bring a little joy to your daily routine. Perfect for enjoying your favourite tea, coffee or hot chocolate, this delightful mug adds a warm, uplifting touch to every sip. A lovely treat for yourself or a thoughtful gift for any bee lover.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/bee-breakfast-mug?variant=57189986107767</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85179-Bee-Print-Breakfast-Mug-Green-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1782144144</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>4.99 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5034123851794</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Mug</g:product_type>
-      <g:color>Green</g:color>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85178</g:id>
-      <g:item_group_id>15018125721975</g:item_group_id>
-      <g:title>Bee Print Breakfast Mug - White</g:title>
-      <g:description>Embrace your mornings with our charming Bee Breakfast Mug, designed to bring a little joy to your daily routine. Perfect for enjoying your favourite tea, coffee or hot chocolate, this delightful mug adds a warm, uplifting touch to every sip. A lovely treat for yourself or a thoughtful gift for any bee lover.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/bee-breakfast-mug?variant=57189986140535</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85178-Bee-Print-Breakfast-Mug-Cream-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1782144145</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>4.99 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5034123851787</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Mug</g:product_type>
-      <g:color>White</g:color>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Homeware</g:custom_label_2>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
@@ -19914,6 +19813,7 @@ Lining 100% Cotton</g:material>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
       <g:price>5.99 GBP</g:price>
+      <g:sale_price>4.19 GBP</g:sale_price>
 
       <g:shipping>
         <g:country>GB</g:country>
@@ -26153,7 +26053,7 @@ Lining 100% Cotton</g:material>
       <g:custom_label_4>Wedding Favours</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CR85712</g:id>
       <g:item_group_id>15391332991351</g:item_group_id>
       <g:title>Crochet: Just What You Need</g:title>
@@ -26207,7 +26107,7 @@ Lining 100% Cotton</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>LW42221</g:id>
       <g:item_group_id>9520811213117</g:item_group_id>
       <g:google_product_category>543543</g:google_product_category>
@@ -47064,111 +46964,6 @@ Backing: 100% Polypropylene</g:material>
     </item>
   
     <item>
-      <g:id>LW42307</g:id>
-      <g:item_group_id>14909141811575</g:item_group_id>
-      <g:title>Jennifer Young Hot Beauty Brightening Menopause Body Oil</g:title>
-      <g:description>A nourishing body oil that softens and soothes dry, sensitive skin, specially formulated for skin undergoing medical menopause. A luxurious blend of coconut oil, vitamin E, sandalwood, and other oils with a light fragrance of grapeseed oil, frankincense, and patchouli. 50ml. Vegan friendly. Paraben free.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/jennifer-young-hot-beauty-brightening-menopause-body-oil?variant=54945794031991</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW42307-Brightening-Menopause-Body-Oil-Cancer-Care-Collection-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1738946961</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>20.00 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5060671872318</g:gtin>
-
-
-      <g:brand>Jennifer Young</g:brand>
-      <g:product_type>Oil</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>Cancer Care</g:custom_label_0>
-      <g:custom_label_1>Cancer Care</g:custom_label_1>
-      <g:custom_label_2>Skincare</g:custom_label_2>
-      <g:custom_label_4>Cancer Care</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>LW42309</g:id>
-      <g:item_group_id>9520986259773</g:item_group_id>
-      <g:google_product_category>2592</g:google_product_category>
-      <g:title>Jennifer Young Hot Beauty Brightening Menopause Body Set</g:title>
-      <g:description>Support your skin through menopause with this complete care set from Jennifer Young, featuring a nourishing body moisturiser and a luxurious body oil. Designed to hydrate, soothe and restore comfort, it helps relieve itchiness, tenderness and dryness while promoting suppleness and radiance. Both formulas are paraben-free, cruelty-free and suitable for sensitive skin, making this the perfect self-care ritual to help you feel confident and shine every day. Key Features:  Helps relieve dryness, tenderness and discomfort, Complete set: body moisturiser + body oil for all-over care, Natural plant oils to hydrate and soothe sensitive, itchy skin, Vegan, cruelty-free and paraben-free , </g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/jennifer-young-hot-beauty-brightening-menopause-body-set?variant=49003976130877</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW42309-Jennifer-Young-Brightening-Menopause-Body-Set-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1783001987</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW42309-Brightening-Menopause-Body-Set-2-Cancer-Care-Collection-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1719405193</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW42309-Brightening-Menopause-Body-Set-3-Cancer-Care-Collection-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1719405193</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>45.00 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5060671872295</g:gtin>
-
-
-      <g:brand>Jennifer Young</g:brand>
-      <g:product_type>Skincare Pack</g:product_type>
-
-      <g:size>3</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-      <g:age_group>adult</g:age_group>
-
-      <g:gender>female</g:gender>
-
-
-
-
-
-      <g:custom_label_0>Cancer Care</g:custom_label_0>
-      <g:custom_label_1>Cancer Care</g:custom_label_1>
-      <g:custom_label_2>Health &amp; Wellbeing</g:custom_label_2>
-      <g:custom_label_4>Cancer Care</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>LW71095</g:id>
       <g:item_group_id>9520993173821</g:item_group_id>
       <g:google_product_category>181</g:google_product_category>
@@ -48214,7 +48009,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CW85857</g:id>
       <g:item_group_id>15541866135927</g:item_group_id>
       <g:title>Kraft Mixed Bag Packs</g:title>
@@ -48373,7 +48168,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>SN85296</g:id>
       <g:item_group_id>15099003502967</g:item_group_id>
       <g:title>Ladies Halloween Welly Socks</g:title>
@@ -50478,7 +50273,7 @@ Backing: 100% Polypropylene</g:material>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85737-Lottie-Lamb-Plush-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625106</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85737-Lottie-Lamb-Plush-4-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625100</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>14.99 GBP</g:price>
       <g:sale_price>7.49 GBP</g:sale_price>
 
@@ -72323,7 +72118,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Race For Life</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>RC80381</g:id>
       <g:item_group_id>9521147085117</g:item_group_id>
       <g:google_product_category>212</g:google_product_category>
@@ -72947,7 +72742,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Race For Life</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>RC80493</g:id>
       <g:item_group_id>9521147838781</g:item_group_id>
       <g:google_product_category>3809</g:google_product_category>
@@ -74373,7 +74168,9 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:link>https://shop.cancerresearchuk.org/products/red-green-hanging-christmas-star-decoration?variant=57355357487479</g:link>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86036-Regal-Tidings-Red--Green-Hanging-Christmas-Star-Decoration-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1786034280</g:image_link>
 
+      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86036-Regal-Tidings-Red--Green-Hanging-Christmas-Star-Decoration-on-Christmas-tree-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1796320467</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86036-Regal-Tidings-Red--Green-Hanging-Christmas-Star-Decoration-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1786034050</g:additional_image_link>
+      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86036-Regal-Tidings-Red--Green-Hanging-Christmas-Star-Decoration-on-wall-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1796320489</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
       <g:price>16.99 GBP</g:price>
@@ -74936,7 +74733,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW85906-Red-and-White-Christmas-Gift-Tag-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1787671354</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.49 GBP</g:price>
 
       <g:shipping>
@@ -76123,6 +75920,7 @@ LED
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
       <g:price>4.99 GBP</g:price>
+      <g:sale_price>3.49 GBP</g:sale_price>
 
       <g:shipping>
         <g:country>GB</g:country>
@@ -76177,6 +75975,7 @@ LED
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
       <g:price>4.99 GBP</g:price>
+      <g:sale_price>3.49 GBP</g:sale_price>
 
       <g:shipping>
         <g:country>GB</g:country>
@@ -76383,7 +76182,7 @@ LED
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85828-Robin-Choir-Candle-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1789034904</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>3.49 GBP</g:price>
 
       <g:shipping>
@@ -108336,7 +108135,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>SU32286</g:id>
       <g:item_group_id>9521336353085</g:item_group_id>
       <g:google_product_category>2169</g:google_product_category>
@@ -108498,7 +108297,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>56077451493751</g:id>
       <g:item_group_id>15219160056183</g:item_group_id>
       <g:title>Sunday Brunch Supersized Mug &amp; Coaster Bundle</g:title>
@@ -113154,7 +112953,7 @@ LED
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CC85842-Tom-Smith-Jewel-Deluxe-Crackers-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1787666781</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>14.99 GBP</g:price>
 
       <g:shipping>
@@ -118246,7 +118045,7 @@ Backing: TPE
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW40412-BARBARA-BACK_1024x1024.jpg?v=1753433233</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>35.00 GBP</g:price>
 
       <g:shipping>
