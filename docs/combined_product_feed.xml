@@ -5703,108 +5703,6 @@ Ground sheet: 100% Polyethylene
     </item>
   
     <item>
-      <g:id>CR85169</g:id>
-      <g:item_group_id>15499284316535</g:item_group_id>
-      <g:title>Bee Print Foldaway Bag - Green</g:title>
-      <g:description>Having a reusable bag to hand often makes everyday trips easier, whether for shopping, errands or days out. This foldaway bag is lightweight and easy to carry, tucking neatly away when not in use. Decorated with a charming bee print, it adds a touch of countryside character while staying practical for life on the go.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/bee-print-foldaway-bag?variant=57190403113335</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85169-Bee-Print-Green-Foldaway-Bag-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1784646279</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>2.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5017414309099</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Bag</g:product_type>
-      <g:color>Green</g:color>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Accessories</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85171</g:id>
-      <g:item_group_id>15499284316535</g:item_group_id>
-      <g:title>Bee Print Foldaway Bag - White</g:title>
-      <g:description>Having a reusable bag to hand often makes everyday trips easier, whether for shopping, errands or days out. This foldaway bag is lightweight and easy to carry, tucking neatly away when not in use. Decorated with a charming bee print, it adds a touch of countryside character while staying practical for life on the go.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/bee-print-foldaway-bag?variant=57190403146103</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85171-Bee-Print-White-Foldaway-Bag-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1784646279</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>2.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5017414309228</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Bag</g:product_type>
-      <g:color>White</g:color>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Accessories</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>CR85190</g:id>
       <g:item_group_id>15499627168119</g:item_group_id>
       <g:title>Bee Print Garden Trug</g:title>
@@ -6219,7 +6117,7 @@ Ground sheet: 100% Polyethylene
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85173-Bee-Print-Tea-Bag-Tidy-Green-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1782144143</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.49 GBP</g:price>
 
       <g:shipping>
@@ -11700,7 +11598,7 @@ Ground sheet: 100% Polyethylene
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/BB82858-Bowelbabe-Tight-Fit-White-TShirt-2_1024x1024.jpg?v=1748534831</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>12.00 GBP</g:price>
       <g:sale_price>6.00 GBP</g:sale_price>
 
@@ -19009,7 +18907,7 @@ Lining 100% Cotton</g:material>
       <g:id>CX85613</g:id>
       <g:item_group_id>9595713454397</g:item_group_id>
       <g:title>Cancer Research UK Wren 2027 Desk Diary</g:title>
-      <g:description>Plan the year ahead in style with this beautiful bird design Cancer Research UK desk diary. Ideal for the busiest of people, this diary is packed with useful pages as well as a week to view diary layout. Features:  13-month diary (December 2026 - December 2027), Week to view layout , Padded front and back covers ,  Additional information pages:  Personal information page; 2025, 2026 and 2027 overview calendars; 2027 forward planner; International holidays and notable dates chart; International dialling codes; International clothing sizes; International paper size chart; Conversion charts; Address/contact pages; Full colour world and UK maps; National Rail map; London Underground map; Notes pages,  </g:description>
+      <g:description>Plan the year ahead in style with this beautiful bird design Cancer Research UK desk diary. Ideal for the busiest of people, this diary is packed with useful pages as well as a week to view diary layout. Features:  13-month diary (December 2026 - December 2027), Week to view layout , Padded front and back covers ,  Additional information pages:  Personal information page; 2025, 2026 and 2027 overview calendars; 2027 forward planner; International holidays and notable dates chart; International dialling codes; International clothing sizes; International paper size chart; Conversion charts; Address/contact pages; UK maps; National Rail map; London Underground map; Notes pages,  </g:description>
       <g:link>https://shop.cancerresearchuk.org/products/cancer-research-uk-desk-diary-birds?variant=49212454928701</g:link>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85613-2027-Wren-Desk-Diary-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1784907526</g:image_link>
 
@@ -26252,7 +26150,7 @@ Lining 100% Cotton</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CR30603</g:id>
       <g:item_group_id>9520812294461</g:item_group_id>
       <g:google_product_category>2669</g:google_product_category>
@@ -26729,7 +26627,7 @@ Lining 100% Cotton</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CR85481</g:id>
       <g:item_group_id>15391346295159</g:item_group_id>
       <g:title>Cygnet Colour Rush Chunky Yarn - Cut Grass</g:title>
@@ -29012,7 +28910,7 @@ Lining 100% Cotton</g:material>
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR30588-Cygnet-Pato-Everyday-DK-Knitting-Yarn-Royal-990-Cancer-Research-UK-Online-Shop_d88b160c-9d93-41d9-aaeb-f87dd38bd876_1024x1024.jpg?v=1771587041</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>2.69 GBP</g:price>
 
       <g:shipping>
@@ -36147,7 +36045,7 @@ Backing: TPE
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84467-Giftwrap-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1758615876</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.69 GBP</g:price>
 
       <g:shipping>
@@ -46814,7 +46712,7 @@ Backing: 100% Polypropylene</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/Julie-Longer-Style-Mono-Lace-Front-Synthetic-Hair-Wig-a-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1783610724</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>324.98 GBP</g:price>
       <g:sale_price>166.65 GBP</g:sale_price>
 
@@ -48675,7 +48573,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CX85801</g:id>
       <g:item_group_id>15523971105143</g:item_group_id>
       <g:title>Large Forest Advent Calendar</g:title>
@@ -48726,7 +48624,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CX81285</g:id>
       <g:item_group_id>15090028544375</g:item_group_id>
       <g:title>Large LED Drip Candle - Pack of 2</g:title>
@@ -51203,7 +51101,7 @@ Backing: 100% Polypropylene</g:material>
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86162-Mid-Size-Hand-Warmers-Chateau-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1791303573</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>4.99 GBP</g:price>
 
       <g:shipping>
@@ -53998,7 +53896,6 @@ Backing: 100% Polypropylene</g:material>
       <g:link>https://shop.cancerresearchuk.org/products/mens-pack-of-2-christmas-socks?variant=53481522102647</g:link>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85833-Mens-Cars-and-Stripes-Christmas-Socks-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1791283474</g:image_link>
 
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85833-Mens-Striped-Christmas-Socks-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1791283513</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
       <g:price>2.99 GBP</g:price>
@@ -54051,9 +53948,8 @@ Backing: 100% Polypropylene</g:material>
       <g:title>Men's Pack of 2 Christmas Socks - Classic Stripes</g:title>
       <g:description>Bring a little extra comfort to cold winter mornings with these festive men's Christmas socks. Whether you're opening presents on Christmas Day, relaxing by the fire, or tackling the annual family board game marathon, these cosy socks are made to keep your feet feeling warm and comfortable throughout winter.  Features  One size: UK 6-11, Pack of 2 Festive Socks, Ideal Stocking Filler or Secret Santa Gift, Soft and Comfortable for Everyday Wear, </g:description>
       <g:link>https://shop.cancerresearchuk.org/products/mens-pack-of-2-christmas-socks?variant=53481522135415</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85833-Mens-Cars-and-Stripes-Christmas-Socks-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1791283474</g:image_link>
+      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85833-Mens-Striped-Christmas-Socks-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1791283513</g:image_link>
 
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85833-Mens-Striped-Christmas-Socks-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1791283513</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
       <g:price>2.99 GBP</g:price>
@@ -58704,7 +58600,7 @@ Backing: 100% Polypropylene</g:material>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR82181-Morning-Meditations-Page-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1761310730</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR82181-Morning-Meditations-Page-4-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1761310742</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>16.99 GBP</g:price>
 
       <g:shipping>
@@ -72754,7 +72650,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Race For Life</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>RC30483</g:id>
       <g:item_group_id>9521150886205</g:item_group_id>
       <g:google_product_category>5004</g:google_product_category>
@@ -72807,7 +72703,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Race For Life</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>RC80513</g:id>
       <g:item_group_id>9521151541565</g:item_group_id>
       <g:google_product_category>5192</g:google_product_category>
@@ -76998,7 +76894,7 @@ Backing: 100% Polypropylene</g:material>
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/Robin-Choir-Christmas-Giftbag-Lifestyle-2048x2048-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1787823098</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.49 GBP</g:price>
 
       <g:shipping>
@@ -94047,226 +93943,6 @@ Backing: 100% Polypropylene</g:material>
     </item>
   
     <item>
-      <g:id>CW84471SANTA</g:id>
-      <g:item_group_id>14670491517303</g:item_group_id>
-      <g:google_product_category>2816</g:google_product_category>
-      <g:title>Santa and Friends 4m Christmas Wrapping Paper - Santa</g:title>
-      <g:description>Featuring a range of festive characters, this wrapping paper is something a little fun for the family's gifts. Four co-ordinating wrapping paper designs available, sold separately. 4m length, 69cm wide, and fully recyclable.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/santa-and-friends-4m-christmas-wrapping-paper?variant=55757575192951</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1757516177</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1758618689</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1758618689</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>4.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>7.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5012213586122</g:gtin>
-
-
-      <g:brand>Giftmaker</g:brand>
-      <g:product_type>Christmas Wrapping Paper</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-      <g:product_width>4 m </g:product_width>
-
-      <g:product_height>69 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Giftbags and Wraps</g:custom_label_1>
-      <g:custom_label_2>Giftbags and Wraps</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CW84471PENGUIN</g:id>
-      <g:item_group_id>14670491517303</g:item_group_id>
-      <g:google_product_category>2816</g:google_product_category>
-      <g:title>Santa and Friends 4m Christmas Wrapping Paper - Penguins</g:title>
-      <g:description>Featuring a range of festive characters, this wrapping paper is something a little fun for the family's gifts. Four co-ordinating wrapping paper designs available, sold separately. 4m length, 69cm wide, and fully recyclable.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/santa-and-friends-4m-christmas-wrapping-paper?variant=55757575225719</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1757516177</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1758618689</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1758618689</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>4.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>7.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5012213586122</g:gtin>
-
-
-      <g:brand>Giftmaker</g:brand>
-      <g:product_type>Christmas Wrapping Paper</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-      <g:product_width>4 m </g:product_width>
-
-      <g:product_height>69 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Giftbags and Wraps</g:custom_label_1>
-      <g:custom_label_2>Giftbags and Wraps</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CW84471MIX</g:id>
-      <g:item_group_id>14670491517303</g:item_group_id>
-      <g:google_product_category>2816</g:google_product_category>
-      <g:title>Santa and Friends 4m Christmas Wrapping Paper - Mixed</g:title>
-      <g:description>Featuring a range of festive characters, this wrapping paper is something a little fun for the family's gifts. Four co-ordinating wrapping paper designs available, sold separately. 4m length, 69cm wide, and fully recyclable.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/santa-and-friends-4m-christmas-wrapping-paper?variant=55757575258487</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1757516177</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1758618689</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1758618689</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>4.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>7.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5012213586122</g:gtin>
-
-
-      <g:brand>Giftmaker</g:brand>
-      <g:product_type>Christmas Wrapping Paper</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-      <g:product_width>4 m </g:product_width>
-
-      <g:product_height>69 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Giftbags and Wraps</g:custom_label_1>
-      <g:custom_label_2>Giftbags and Wraps</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CW84471GONK</g:id>
-      <g:item_group_id>14670491517303</g:item_group_id>
-      <g:google_product_category>2816</g:google_product_category>
-      <g:title>Santa and Friends 4m Christmas Wrapping Paper - Gonks</g:title>
-      <g:description>Featuring a range of festive characters, this wrapping paper is something a little fun for the family's gifts. Four co-ordinating wrapping paper designs available, sold separately. 4m length, 69cm wide, and fully recyclable.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/santa-and-friends-4m-christmas-wrapping-paper?variant=55757575291255</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1757516177</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1758618689</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW84471-Gift-Wrap-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1758618689</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>4.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>7.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5012213586122</g:gtin>
-
-
-      <g:brand>Giftmaker</g:brand>
-      <g:product_type>Christmas Wrapping Paper</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-      <g:product_width>4 m </g:product_width>
-
-      <g:product_height>69 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Giftbags and Wraps</g:custom_label_1>
-      <g:custom_label_2>Giftbags and Wraps</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>CW85888BLUE</g:id>
       <g:item_group_id>15539969818999</g:item_group_id>
       <g:google_product_category>2816</g:google_product_category>
@@ -104662,7 +104338,7 @@ LED
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85825-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1794936236</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>12.99 GBP</g:price>
 
       <g:shipping>
@@ -108299,7 +107975,7 @@ LED
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CD85593</g:id>
       <g:item_group_id>15520896582007</g:item_group_id>
       <g:google_product_category>95</g:google_product_category>
@@ -108591,7 +108267,7 @@ LED
       <g:custom_label_4>Digital Products</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>VG86734</g:id>
       <g:item_group_id>15551268716919</g:item_group_id>
       <g:title>The Gift of Progress in Breast Cancer Research - £500</g:title>
