@@ -19021,7 +19021,7 @@ Lining 100% Cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85765-Christmas-Character-Pet-Toy-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1793365725</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>3.99 GBP</g:price>
 
       <g:shipping>
@@ -22615,7 +22615,7 @@ Lining 100% Cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/Christmas-Single-Pendant-NecklaceCancer-Research-UK-Online-Shop_1024x1024.jpg?v=1757492900</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.49 GBP</g:price>
 
       <g:shipping>
@@ -23372,58 +23372,6 @@ Lining 100% Cotton</g:material>
       <g:custom_label_0>General Merchandise</g:custom_label_0>
       <g:custom_label_1>Christmas Gifts</g:custom_label_1>
       <g:custom_label_2>Accessories</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CW81823PUDDING</g:id>
-      <g:item_group_id>14669213172087</g:item_group_id>
-      <g:google_product_category>2816</g:google_product_category>
-      <g:title>Christmas Puddings Festive Fun Recyclable 2m Kraft Christmas Wrapping Paper</g:title>
-      <g:description>Bring a little fun to your gift wrapping with this Festive Fun range of fully recyclable kraft paper gift wrap. Three wrapping paper designs, sold separately, are available, along with co-ordinating gift tags and accessories. This design shows a repeating pattern of Christmas puddings on a brown kraft paper background. 2m length and fully recyclable.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/trees-festive-fun-recyclable-2m-kraft-christmas-wrapping-paper-copy?variant=53471961678199</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81823PUDDING-2m-Kraft-Christmas-Wrapping-Paper-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1728634402</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81823-Festive-Fun-Trees-Wrapping-Paper-Lifestyle-Cancer-Research-UK-Online-Shop_eeb6bc0f-14ab-4990-80fe-be6f502fb311_1024x1024.jpg?v=1729512993</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>4.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>7.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5012213566070</g:gtin>
-
-
-      <g:brand>Giftmaker</g:brand>
-      <g:product_type>Christmas Wrapping Paper</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Giftbags and Wraps</g:custom_label_1>
-      <g:custom_label_2>Giftbags and Wraps</g:custom_label_2>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
@@ -26003,7 +25951,7 @@ Lining 100% Cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW85890-Cute-Novelty-Christmas-Wrapping-Paper-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1787671083</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.69 GBP</g:price>
 
       <g:shipping>
@@ -26572,7 +26520,7 @@ Lining 100% Cotton</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CR85481</g:id>
       <g:item_group_id>15391346295159</g:item_group_id>
       <g:title>Cygnet Colour Rush Chunky Yarn - Cut Grass</g:title>
@@ -27192,7 +27140,7 @@ Lining 100% Cotton</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CR85491</g:id>
       <g:item_group_id>15391524159863</g:item_group_id>
       <g:title>Cygnet Colour Rush DK Yarn - Funshine</g:title>
@@ -38150,171 +38098,6 @@ Lining: 92% Modal/ 8% elastane</g:material>
     </item>
   
     <item>
-      <g:id>CW81773</g:id>
-      <g:item_group_id>14618110394743</g:item_group_id>
-      <g:google_product_category>5838</g:google_product_category>
-      <g:title>Gingerbread Family Gift Bag - M</g:title>
-      <g:description>A fun-filled gift bag featuring a gingerbread family, made from fully recyclable materials. Features a scalloped top edge giving a snow-topped look.  Available in 3 sizes, Includes co-ordinating gift tag, Recyclable: see bag for details, Co-ordinating gift wrap also available,  Snap, sprinkle, and style your space with our full range of gingerbread decorations and homewares.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/gingerbread-family-gift-bag?variant=53454370734455</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81773-Gingerbread-Gift-Bag-Medium-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1727681777</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81772-Gingerbread-Gift-Bag-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1729512666</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5012213543736</g:gtin>
-
-
-      <g:brand>Giftmaker</g:brand>
-      <g:product_type>Gift Bags</g:product_type>
-
-      <g:size>M</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-      <g:product_length>10 cm </g:product_length>
-
-      <g:product_width>21.5 cm </g:product_width>
-
-      <g:product_height>26.5 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Giftbags and Wraps</g:custom_label_1>
-      <g:custom_label_2>Giftbags and Wraps</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CW81772</g:id>
-      <g:item_group_id>14618110394743</g:item_group_id>
-      <g:google_product_category>5838</g:google_product_category>
-      <g:title>Gingerbread Family Gift Bag - L</g:title>
-      <g:description>A fun-filled gift bag featuring a gingerbread family, made from fully recyclable materials. Features a scalloped top edge giving a snow-topped look.  Available in 3 sizes, Includes co-ordinating gift tag, Recyclable: see bag for details, Co-ordinating gift wrap also available,  Snap, sprinkle, and style your space with our full range of gingerbread decorations and homewares.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/gingerbread-family-gift-bag?variant=53454370767223</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81772-Gingerbread-Gift-Bag-Large-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1727681774</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81772-Gingerbread-Gift-Bag-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1729512666</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.99 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5012213543729</g:gtin>
-
-
-      <g:brand>Giftmaker</g:brand>
-      <g:product_type>Gift Bags</g:product_type>
-
-      <g:size>L</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-      <g:product_length>14 cm </g:product_length>
-
-      <g:product_width>26.6 cm </g:product_width>
-
-      <g:product_height>33 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Giftbags and Wraps</g:custom_label_1>
-      <g:custom_label_2>Giftbags and Wraps</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CW81771</g:id>
-      <g:item_group_id>14618110394743</g:item_group_id>
-      <g:google_product_category>5838</g:google_product_category>
-      <g:title>Gingerbread Family Gift Bag - XL</g:title>
-      <g:description>A fun-filled gift bag featuring a gingerbread family, made from fully recyclable materials. Features a scalloped top edge giving a snow-topped look.  Available in 3 sizes, Includes co-ordinating gift tag, Recyclable: see bag for details, Co-ordinating gift wrap also available,  Snap, sprinkle, and style your space with our full range of gingerbread decorations and homewares.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/gingerbread-family-gift-bag?variant=53454370799991</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81771-Gingerbread-Gift-Bag-Extra-Large-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1727681772</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81772-Gingerbread-Gift-Bag-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1729512666</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>2.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5012213543712</g:gtin>
-
-
-      <g:brand>Giftmaker</g:brand>
-      <g:product_type>Gift Bags</g:product_type>
-
-      <g:size>XL</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-      <g:product_length>14 cm </g:product_length>
-
-      <g:product_width>33 cm </g:product_width>
-
-      <g:product_height>46 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Giftbags and Wraps</g:custom_label_1>
-      <g:custom_label_2>Giftbags and Wraps</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>CX84634</g:id>
       <g:item_group_id>15090030870903</g:item_group_id>
       <g:title>Gingerbread House Cookie Jar</g:title>
@@ -48513,7 +48296,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CD85582</g:id>
       <g:item_group_id>15520895926647</g:item_group_id>
       <g:google_product_category>95</g:google_product_category>
@@ -48618,7 +48401,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CR84933LEAF</g:id>
       <g:item_group_id>9522269389117</g:item_group_id>
       <g:google_product_category>5910</g:google_product_category>
@@ -50488,7 +50271,7 @@ Backing: 100% Polypropylene</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86141-Fur-2-litre-HWB-Chocolate-LUXURY-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1792585693</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>8.49 GBP</g:price>
 
       <g:shipping>
@@ -52488,64 +52271,6 @@ Backing: 100% Polypropylene</g:material>
       <g:product_length>82 mm </g:product_length>
 
       <g:product_width>76 mm </g:product_width>
-
-      <g:product_height>118 mm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85517</g:id>
-      <g:item_group_id>15393217184119</g:item_group_id>
-      <g:title>Meg Hawkins Candle Highland Cow - Apple Orchard</g:title>
-      <g:description>Create a warm, rustic welcome in any room with this charming candle, wrapped in a delightful watercolour Highland cow design that brings a touch of countryside cheer to your space. Light it up and enjoy over two days of total burn time as the fragrance gently fills your home. The scent captures the crisp sweetness of an apple orchard—think juicy apples and fresh autumn air. Features  Apple scented, 50 hour burn time,  </g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/meg-hawkins-candle-highland-cow-apple-orchard?variant=56773071536503</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85517-Meg-Hawkins-Highland-Cow-Candle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1771845547</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85517-Meg-Hawkins-Highland-Cow-Candle-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1771845559</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85517-Meg-Hawkins-Highland-Cow-Candle-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1771845559</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85517-Meg-Hawkins-Highland-Cow-Candle-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1771845559</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>11.99 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5063322115963</g:gtin>
-
-
-      <g:brand>Meg Hawkins</g:brand>
-      <g:product_type>Candle</g:product_type>
-
-      <g:size>1</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-      <g:material>Glass
-70% Soy Wax/30% Paraffin Wax</g:material>
-
-      <g:product_length>82 mm </g:product_length>
-
-      <g:product_width>78 mm </g:product_width>
 
       <g:product_height>118 mm </g:product_height>
 
@@ -72606,7 +72331,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Race For Life</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>RC38913</g:id>
       <g:item_group_id>9521152917821</g:item_group_id>
       <g:google_product_category>4550</g:google_product_category>
@@ -72769,7 +72494,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Race For Life</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>RC80492</g:id>
       <g:item_group_id>9521155735869</g:item_group_id>
       <g:google_product_category>1856</g:google_product_category>
@@ -78705,7 +78430,7 @@ Backing: 100% Polypropylene</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/GEORGIASKIN_1024x1024.jpg?v=1719236146</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
+      <g:availability>in stock</g:availability>
       <g:price>31.67 GBP</g:price>
 
       <g:shipping>
@@ -90467,7 +90192,7 @@ Backing: 100% Polypropylene</g:material>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW82770-Royce-Maisie-Black-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1728571775</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW82989-Royce-Maisie-Ivory-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1728571775</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
+      <g:availability>in stock</g:availability>
       <g:price>31.67 GBP</g:price>
 
       <g:shipping>
@@ -90525,7 +90250,7 @@ Backing: 100% Polypropylene</g:material>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW82770-Royce-Maisie-Black-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1728571775</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW82989-Royce-Maisie-Ivory-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1728571775</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
+      <g:availability>in stock</g:availability>
       <g:price>31.67 GBP</g:price>
 
       <g:shipping>
@@ -108805,7 +108530,7 @@ LED
       <g:custom_label_4>Digital Products</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>VG86733</g:id>
       <g:item_group_id>15551268651383</g:item_group_id>
       <g:title>The Gift of Progress in Kinder Treatments - £500</g:title>
@@ -109161,7 +108886,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>SU79631</g:id>
       <g:item_group_id>9520924655933</g:item_group_id>
       <g:google_product_category>639</g:google_product_category>
@@ -120318,7 +120043,7 @@ Backing: TPE
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86168-Beanie-Hat-Black-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1784907524</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.99 GBP</g:price>
 
       <g:shipping>
