@@ -10576,58 +10576,6 @@ Ground sheet: 100% Polyethylene
     </item>
   
     <item>
-      <g:id>BB84970GREEN</g:id>
-      <g:item_group_id>15449026822519</g:item_group_id>
-      <g:title>Bowelbabe Fund Green Leopard Print Travel Tag</g:title>
-      <g:description>Inspired by a legacy that encouraged us to live boldly and unapologetically, this green leopard print travel tag brings colour, confidence and personality to every journey. Designed for those who aren’t afraid to stand out, its bright pattern makes identifying your luggage quick and stress‑free at airport carousels and busy travel hubs.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/bowelbabe-fund-green-leopard-print-travel-tag?variant=56988596535671</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/BB84970GREEN-Luggage-Tag-Leopard-Teal-Pk-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1774013156</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/BB84970GREEN-Luggage-Tag-Leopard-Teal-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1774013156</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5023674247712</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Travel Accessories</g:product_type>
-      <g:color>green</g:color>
-
-      <g:size>2</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Bowelbabe</g:custom_label_1>
-      <g:custom_label_2>Accessories</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>BB84942</g:id>
       <g:item_group_id>15449114247543</g:item_group_id>
       <g:google_product_category>4358</g:google_product_category>
@@ -20564,7 +20512,7 @@ Lining 100% Cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85760-11cm-Christmas-Bears-with-Antlers-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1793364482</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
+      <g:availability>in stock</g:availability>
       <g:price>2.99 GBP</g:price>
 
       <g:shipping>
@@ -27846,7 +27794,7 @@ Lining 100% Cotton</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CR85510</g:id>
       <g:item_group_id>15391673483639</g:item_group_id>
       <g:title>Cygnet Knitting Needle - K/P 30cmx4.00mm</g:title>
@@ -27946,7 +27894,7 @@ Lining 100% Cotton</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CR71668</g:id>
       <g:item_group_id>9520812851517</g:item_group_id>
       <g:google_product_category>2669</g:google_product_category>
@@ -31714,7 +31662,7 @@ Lining 100% Cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW85898-Disney-Princess-Christmas-Wrapping-Paper-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1787671171</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.49 GBP</g:price>
 
       <g:shipping>
@@ -38168,7 +38116,7 @@ Lining: 92% Modal/ 8% elastane</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85943-Gingerbread-Mason-Jar-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1787671660</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>2.49 GBP</g:price>
 
       <g:shipping>
@@ -43037,7 +42985,7 @@ Backing: 100% Polypropylene</g:material>
       <g:id>CX83699</g:id>
       <g:item_group_id>15089095377271</g:item_group_id>
       <g:title>Highland Cow Christmas Mug</g:title>
-      <g:description>Cosy up with this charming Highland cow mug, complete with a Father Christmas hat and festive holly detail. Perfect for hot chocolates on chilly winter nights, it’s just as delightful for everyday cuppas.  Looking for more of this shaggy Scottish icon? Discover the rest of our Highland cow decorations, homewares and gifts.</g:description>
+      <g:description>Make every Christmas cuppa a little cosier with this adorable Highland Cow mug! Complete with a wonderfully shaggy, textured finish, Father Christmas hat and festive holly detail, it's perfect for sipping hot chocolate, tea or your favourite latte while relaxing at home. Looking for more of this shaggy Scottish icon? Discover the rest of our Highland cow decorations, homewares and gifts.</g:description>
       <g:link>https://shop.cancerresearchuk.org/products/highland-cow-shaped-mug?variant=55599660499319</g:link>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX83699-Highland-Cow-Mug-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1755192073</g:image_link>
 
@@ -43178,12 +43126,15 @@ Backing: 100% Polypropylene</g:material>
 
       <g:brand>Cancer Research UK</g:brand>
       <g:product_type>Earmuffs</g:product_type>
+      <g:color>brown</g:color>
 
-      <g:size>0</g:size>
+      <g:size>4</g:size>
       <g:size_type>regular</g:size_type>
       <g:size_system>UK</g:size_system>
 
+      <g:age_group>toddler</g:age_group>
 
+      <g:gender>unisex</g:gender>
 
       <g:material>100% Polyester</g:material>
 
@@ -43418,7 +43369,7 @@ Backing: 100% Polypropylene</g:material>
       <g:id>CX86093</g:id>
       <g:item_group_id>15513789202807</g:item_group_id>
       <g:title>Highland Cow Plush Cushion</g:title>
-      <g:description>This irresistibly soft Highland Cow plush cushion makes a charming Christmas gift, featuring a fluffy textured finish, adorable character design and soft polyester filling. Perfect for adding festive warmth and personality to any home. Looking for more of this shaggy Scottish icon? Discover the rest of our Highland cow decorations, homewares and gifts.</g:description>
+      <g:description>Make your favourite spot on the sofa even cosier with this irresistibly soft Highland Cow plush cushion. With its fluffy textured finish, adorable character design and soft polyester filling, it's a charming addition to sofas, armchairs and snug reading corners. Perfect for bringing comfort and personality into your home or gifting at Christmas. Looking for more of this shaggy Scottish icon? Discover the rest of our Highland cow decorations, homewares and gifts.</g:description>
       <g:link>https://shop.cancerresearchuk.org/products/highland-cow-plush-cushion?variant=57299508167031</g:link>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86093-Highland-Cow-Head-Shaped-Cushion-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1789044576</g:image_link>
 
@@ -43688,7 +43639,7 @@ Backing: 100% Polypropylene</g:material>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX83877-Highland-Cow-Slippers-Medium-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1756822422</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX83877-Highland-Cow-Slippers-Medium-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1756822407</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
+      <g:availability>in stock</g:availability>
       <g:price>7.99 GBP</g:price>
 
       <g:shipping>
@@ -48785,7 +48736,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CX76460</g:id>
       <g:item_group_id>14671901720951</g:item_group_id>
       <g:title>LED Candle with Drip Effect - 4 Pack</g:title>
@@ -48838,7 +48789,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CX81284</g:id>
       <g:item_group_id>15090028478839</g:item_group_id>
       <g:title>LED Lantern -4 Pack</g:title>
@@ -52664,61 +52615,6 @@ Backing: 100% Polypropylene</g:material>
     </item>
   
     <item>
-      <g:id>CR85540</g:id>
-      <g:item_group_id>15393215644023</g:item_group_id>
-      <g:title>Meg Hawkins Ceramic Highland Cow Mug</g:title>
-      <g:description>Bring a touch of countryside charm to your kitchen with this beautifully illustrated watercolour Highland cow ceramic breakfast mug. Made from sturdy, high‑quality ceramic and generously sized, it's ready for your morning coffee, evening tea and winter hot chocolate.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/meg-hawkins-cup-highland-cow?variant=56773068128631</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85540-Meg-Hawkins-Cow-Mug-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1771841785</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85540-Meg-Hawkins-Cow-Mug-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1771850986</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>9.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5063322122732</g:gtin>
-
-
-      <g:brand>Meg Hawkins</g:brand>
-      <g:product_type>Mug</g:product_type>
-
-      <g:size>2</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-      <g:material>ceramic</g:material>
-
-      <g:product_length>100 mm </g:product_length>
-
-      <g:product_width>130 mm </g:product_width>
-
-      <g:product_height>80 mm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>CR85539</g:id>
       <g:item_group_id>15393215775095</g:item_group_id>
       <g:title>Meg Hawkins Ceramic Sheep Mug</g:title>
@@ -55405,7 +55301,7 @@ Backing: 100% Polypropylene</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW42342-MooGoo-Lip-Balm-Cow-Lick-Group-2-Cancer-Research-UK-Online-Shop_1_1fd1bfc6-1506-4205-9d7c-0b9055421990_1024x1024.jpg?v=1719230292</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>4.49 GBP</g:price>
 
       <g:shipping>
@@ -72818,7 +72714,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Race For Life</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>RC26861</g:id>
       <g:item_group_id>9522286625085</g:item_group_id>
       <g:google_product_category>5192</g:google_product_category>
@@ -72990,7 +72886,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>SHINEGARLAND</g:id>
       <g:item_group_id>15518619861367</g:item_group_id>
       <g:title>Rainbow Lei Garlands - 2</g:title>
@@ -75848,7 +75744,7 @@ Inner Lining: 100% Polypropylene
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85626-Robin-Choir-Mug-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1788795539</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>4.49 GBP</g:price>
 
       <g:shipping>
@@ -76308,7 +76204,7 @@ Inner Lining: 100% Polypropylene
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/Robin-Choir-Teatime-Bundle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1791978181</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>7.79 GBP</g:price>
 
       <g:shipping>
@@ -91070,7 +90966,7 @@ Backing: 100% Polypropylene</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW71108-Royce-Pocketed-Softcup-Comfi-bra-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1773405577</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
+      <g:availability>in stock</g:availability>
       <g:price>30.00 GBP</g:price>
 
       <g:shipping>
@@ -109152,7 +109048,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>SU79625</g:id>
       <g:item_group_id>9520925180221</g:item_group_id>
       <g:google_product_category>639</g:google_product_category>
@@ -109266,7 +109162,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>SU82402</g:id>
       <g:item_group_id>15351400431991</g:item_group_id>
       <g:title>The Great Stand Up To Cancer Bake Off 2025 Star Baker Apron</g:title>
@@ -111316,7 +111212,7 @@ LED
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CC84517-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1757331151</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>12.99 GBP</g:price>
 
       <g:shipping>
@@ -117520,7 +117416,7 @@ Backing: TPE
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW82620-Trulife-Initial-Softie-Breastform-with-Bag-in-Dark-Tone-Cancer-Research-UK-Online-Shop-Back_1024x1024.jpg?v=1753434915</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
+      <g:availability>in stock</g:availability>
       <g:price>30.00 GBP</g:price>
 
       <g:shipping>
