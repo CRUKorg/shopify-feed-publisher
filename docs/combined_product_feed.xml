@@ -2070,56 +2070,6 @@ Ground sheet: 100% Polyethylene
     </item>
   
     <item>
-      <g:id>CX86065RED</g:id>
-      <g:item_group_id>15526183600503</g:item_group_id>
-      <g:title>35cm Sitting Elf Decoration - Red</g:title>
-      <g:description>Add a sprinkle of Christmas mischief to your home with this 35cm Sitting Elf Decoration. Perched and ready for festive fun, this cheerful elf is perfect for shelves, mantelpieces and windowsills. With its bright colours and playful design, it's sure to delight children and bring plenty of Christmas magic to your decorations.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/35cm-sitting-elf-decoration?variant=57629130490231</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86065-35cm-Sitting-Elf-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1792579356</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:price>5.99 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5024418157526</g:gtin>
-
-
-      <g:product_type>Christmas Decorations</g:product_type>
-      <g:color>Red</g:color>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Gifts</g:custom_label_1>
-      <g:custom_label_2>Decorations</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>CX86065GREEN</g:id>
       <g:item_group_id>15526183600503</g:item_group_id>
       <g:title>35cm Sitting Elf Decoration - Green</g:title>
@@ -2152,6 +2102,56 @@ Ground sheet: 100% Polyethylene
 
       <g:product_type>Christmas Decorations</g:product_type>
       <g:color>Green</g:color>
+
+      <g:size>0</g:size>
+      <g:size_type>regular</g:size_type>
+      <g:size_system>UK</g:size_system>
+
+
+
+
+
+
+
+      <g:custom_label_0>General Merchandise</g:custom_label_0>
+      <g:custom_label_1>Christmas Gifts</g:custom_label_1>
+      <g:custom_label_2>Decorations</g:custom_label_2>
+      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
+    </item>
+  
+    <item>
+      <g:id>CX86065RED</g:id>
+      <g:item_group_id>15526183600503</g:item_group_id>
+      <g:title>35cm Sitting Elf Decoration - Red</g:title>
+      <g:description>Add a sprinkle of Christmas mischief to your home with this 35cm Sitting Elf Decoration. Perched and ready for festive fun, this cheerful elf is perfect for shelves, mantelpieces and windowsills. With its bright colours and playful design, it's sure to delight children and bring plenty of Christmas magic to your decorations.</g:description>
+      <g:link>https://shop.cancerresearchuk.org/products/35cm-sitting-elf-decoration?variant=57629130490231</g:link>
+      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86065-35cm-Sitting-Elf-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1792579356</g:image_link>
+
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:price>5.99 GBP</g:price>
+
+      <g:shipping>
+        <g:country>GB</g:country>
+        <g:service>Standard</g:service>
+        <g:price>3.99 GBP</g:price>
+      </g:shipping>
+      <g:shipping>
+        <g:country>GB</g:country>
+        <g:service>Next Working Day</g:service>
+        <g:price>6.99 GBP</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>GB</g:country>
+        <g:price_threshold>50.00 GBP</g:price_threshold>
+      </g:free_shipping_threshold>
+
+      <g:ships_from_country>GB</g:ships_from_country>
+      <g:gtin>5024418157526</g:gtin>
+
+
+      <g:product_type>Christmas Decorations</g:product_type>
+      <g:color>Red</g:color>
 
       <g:size>0</g:size>
       <g:size_type>regular</g:size_type>
@@ -11777,7 +11777,7 @@ Ground sheet: 100% Polyethylene
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR80905-BCA-Accessories-Set-Online-Shop-Cancer-Research-UK_1024x1024.jpg?v=1770145799</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>6.49 GBP</g:price>
       <g:sale_price>3.99 GBP</g:sale_price>
 
@@ -21022,7 +21022,7 @@ Lining 100% Cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85978-Dangly-Christmas-Earrings-Cancer-Research-UK-Online-Shop_ad78e35a-4695-4dae-b545-d4a32cb711de_1024x1024.jpg?v=1787671920</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.49 GBP</g:price>
 
       <g:shipping>
@@ -28757,7 +28757,7 @@ Lining 100% Cotton</g:material>
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR30588-Cygnet-Pato-Everyday-DK-Knitting-Yarn-Royal-990-Cancer-Research-UK-Online-Shop_d88b160c-9d93-41d9-aaeb-f87dd38bd876_1024x1024.jpg?v=1771587041</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>2.69 GBP</g:price>
 
       <g:shipping>
@@ -34076,65 +34076,6 @@ Backing: TPE
       <g:custom_label_0>General Merchandise</g:custom_label_0>
       <g:custom_label_1>General Merchandise</g:custom_label_1>
       <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85739</g:id>
-      <g:item_group_id>15405432602999</g:item_group_id>
-      <g:title>Ethel the Plush Sitting Grey Elephant</g:title>
-      <g:description>Bring Ethel the Elephant along on every adventure. With ultra‑soft plush fur, floppy ears and a gently cushioned, soft trunk, Ethel is made for cuddling, carrying and comforting little ones all day long.  And with its name stitched on the foot, it becomes an extra‑special companion children will treasure.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/ethel-the-plush-sitting-grey-elephant-22-cm?variant=56827820376439</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85739-Ethel-Elephant-Plush-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625340</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85739-Ethel-Elephant-Plush-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625355</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85739-Ethel-Elephant-Plush-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625355</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85739-Ethel-Elephant-Plush-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625355</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85739-Ethel-Elephant-Plush-5-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625355</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85739-Ethel-Elephant-Plush-4-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625355</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>14.99 GBP</g:price>
-      <g:sale_price>7.49 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5063322094459</g:gtin>
-
-
-      <g:product_type>Toy</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-      <g:material>Polyester</g:material>
-
-      <g:product_length>180 mm </g:product_length>
-
-      <g:product_width>260 mm </g:product_width>
-
-      <g:product_height>225 mm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Accessories</g:custom_label_2>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
@@ -43419,59 +43360,6 @@ Backing: 100% Polypropylene</g:material>
     </item>
   
     <item>
-      <g:id>CX86128COW</g:id>
-      <g:item_group_id>15553512866167</g:item_group_id>
-      <g:title>Highland Cow Plush Keyring</g:title>
-      <g:description>Add a little countryside charm to your everyday essentials. Soft, characterful and easy to carry, this keyring is a simple way to personalise keys, bags or backpacks while making them easier to spot. Its friendly design brings a touch of the Scottish Highlands wherever you go.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/highland-cow-keychain?variant=57449123742071</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86128-Christmas-Highland-Cow-Keyring-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1789044575</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86128-Christmas-Highland-Cow-Keyring-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1789055380</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86128-Christmas-Pudding-and-Cow-Keyring-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1789055382</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>3.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-
-      <g:mpn>CX86128COW</g:mpn>
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Keyring</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-      <g:material>100% Polyester</g:material>
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Gifts</g:custom_label_1>
-      <g:custom_label_2>Accessories</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>CX83697</g:id>
       <g:item_group_id>15089095180663</g:item_group_id>
       <g:title>Highland Cow Salt and Pepper Shaker Set</g:title>
@@ -43639,7 +43527,7 @@ Backing: 100% Polypropylene</g:material>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX83877-Highland-Cow-Slippers-Medium-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1756822422</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX83877-Highland-Cow-Slippers-Medium-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1756822407</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>7.99 GBP</g:price>
 
       <g:shipping>
@@ -44951,60 +44839,6 @@ Backing: 100% Polypropylene</g:material>
     </item>
   
     <item>
-      <g:id>CX83849</g:id>
-      <g:item_group_id>15076753867127</g:item_group_id>
-      <g:google_product_category>4257</g:google_product_category>
-      <g:title>Humphrey the Hare Duo Tea Towels</g:title>
-      <g:description>This set of two tea towels offers both functionality and seasonal charm for your kitchen. Designed for both function and style, these towels offer excellent absorbency and durability, making them ideal for drying dishes, hands, or surfaces.  Looking for more of Humphrey? Spring into the rest of our sweet hare decorations, homewares and gifts.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/humphrey-hare-duo-tea-towels?variant=55552426672503</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX83849-Humphrey-Hare-Duo-Tea-Towels-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1754488435</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>4.99 GBP</g:price>
-      <g:sale_price>3.49 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5023674242021</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Tea Towel</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-      <g:product_length>74 cm </g:product_length>
-
-      <g:product_width>48 cm </g:product_width>
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Gifts</g:custom_label_1>
-      <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>CX83861</g:id>
       <g:item_group_id>15078692520311</g:item_group_id>
       <g:title>Humphrey the Hare Hot Water Bottle</g:title>
@@ -45741,63 +45575,6 @@ Backing: 100% Polypropylene</g:material>
     </item>
   
     <item>
-      <g:id>CX84537</g:id>
-      <g:item_group_id>15089096819063</g:item_group_id>
-      <g:google_product_category>631</g:google_product_category>
-      <g:title>Jake the Jack Russell Mug</g:title>
-      <g:description>Enjoy your favourite hot drink in style with this charming Fine China mug featuring an adorable Jack Russell sitting obediently on the front.  Its generous size and comfortable handle make it ideal for breakfast time and beyond.  Enjoying Jake and Betty? Unleash more Terrier gifts and homewares!</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/jake-the-jack-russell-mug?variant=55599664234871</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR84537-Jake-the-Jack-Russell-Mug-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1768481697</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>4.99 GBP</g:price>
-      <g:sale_price>2.99 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5034123845373</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Mug</g:product_type>
-      <g:color>White</g:color>
-
-      <g:size>3</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-      <g:material>Fine China</g:material>
-
-      <g:product_length>10 cm </g:product_length>
-
-      <g:product_width>13 cm </g:product_width>
-
-      <g:product_height>10 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Gifts</g:custom_label_1>
-      <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>CX84553HERE</g:id>
       <g:item_group_id>15134554030455</g:item_group_id>
       <g:title>Jake the Jack Russell Plaque - The dog's in charge we just live here</g:title>
@@ -46342,63 +46119,6 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_1>Christmas Cards</g:custom_label_1>
       <g:custom_label_2>Cards</g:custom_label_2>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85742</g:id>
-      <g:item_group_id>15405432537463</g:item_group_id>
-      <g:title>Katie the Plush Light Pink Bunny Keyring</g:title>
-      <g:description>Let Katie the Bunny travel with you wherever you go, bringing a gentle pop of pink to your daily adventures. Picture this plush keyring clipped neatly onto a school bag, backpack or pair of keys. Her soft pink fur, plush feel and strong silver chain make her a practical and durable choice for busy days.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/katie-the-plush-light-pink-bunny-keyring?variant=56827820179831</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85742-Katie-Bunny-Plush-Keyring-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625730</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85742-Katie-Bunny-Plush-Keyring-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625730</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85742-Katie-Bunny-Plush-Keyring-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625730</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85742-Katie-Bunny-Plush-Keyring-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625724</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>7.49 GBP</g:price>
-      <g:sale_price>3.75 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5063322127072</g:gtin>
-
-
-      <g:product_type>Keyring</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-      <g:material>Polyester</g:material>
-
-      <g:product_length>50 mm </g:product_length>
-
-      <g:product_width>220 mm </g:product_width>
-
-      <g:product_height>195 mm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Accessories</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
     <item>
@@ -47219,6 +46939,59 @@ Backing: 100% Polypropylene</g:material>
     </item>
   
     <item>
+      <g:id>CX85458GREEN</g:id>
+      <g:item_group_id>15630019461495</g:item_group_id>
+      <g:title>Ladies Fluffy Socks - Green</g:title>
+      <g:description>Cold feet? Not this Christmas! Treat your toes to a little festive cosiness with these wonderfully fluffy socks. Whether you're watching Christmas films, unwrapping presents or curling up on the sofa, they're perfect for keeping your feet snug. Available in six gorgeous colours, they make a lovely stocking filler while helping to fund Cancer Research UK's life-saving work. Features  Single pair of socks, UK 4-8, Six fabulously fluffy styles, </g:description>
+      <g:link>https://shop.cancerresearchuk.org/products/ladies-fluffy-socks?variant=57828158931319</g:link>
+      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85458GREEN-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1796920950</g:image_link>
+
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:price>3.49 GBP</g:price>
+
+      <g:shipping>
+        <g:country>GB</g:country>
+        <g:service>Standard</g:service>
+        <g:price>3.99 GBP</g:price>
+      </g:shipping>
+      <g:shipping>
+        <g:country>GB</g:country>
+        <g:service>Next Working Day</g:service>
+        <g:price>6.99 GBP</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>GB</g:country>
+        <g:price_threshold>50.00 GBP</g:price_threshold>
+      </g:free_shipping_threshold>
+
+      <g:ships_from_country>GB</g:ships_from_country>
+
+      <g:mpn>CX85458GREEN</g:mpn>
+
+      <g:brand>Feathers &amp; Fluff</g:brand>
+      <g:product_type>Socks</g:product_type>
+      <g:color>Green</g:color>
+
+      <g:size>0</g:size>
+      <g:size_type>regular</g:size_type>
+      <g:size_system>UK</g:size_system>
+
+      <g:age_group>kids</g:age_group>
+
+      <g:gender>unisex</g:gender>
+
+
+
+
+
+      <g:custom_label_0>General Merchandise</g:custom_label_0>
+      <g:custom_label_1>Christmas Gifts</g:custom_label_1>
+      <g:custom_label_2>Clothing</g:custom_label_2>
+      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
+    </item>
+  
+    <item>
       <g:id>CX85458GREY</g:id>
       <g:item_group_id>15630019461495</g:item_group_id>
       <g:title>Ladies Fluffy Socks - Grey</g:title>
@@ -47305,59 +47078,6 @@ Backing: 100% Polypropylene</g:material>
       <g:brand>Feathers &amp; Fluff</g:brand>
       <g:product_type>Socks</g:product_type>
       <g:color>Blue</g:color>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-      <g:age_group>kids</g:age_group>
-
-      <g:gender>unisex</g:gender>
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Gifts</g:custom_label_1>
-      <g:custom_label_2>Clothing</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CX85458GREEN</g:id>
-      <g:item_group_id>15630019461495</g:item_group_id>
-      <g:title>Ladies Fluffy Socks - Green</g:title>
-      <g:description>Cold feet? Not this Christmas! Treat your toes to a little festive cosiness with these wonderfully fluffy socks. Whether you're watching Christmas films, unwrapping presents or curling up on the sofa, they're perfect for keeping your feet snug. Available in six gorgeous colours, they make a lovely stocking filler while helping to fund Cancer Research UK's life-saving work. Features  Single pair of socks, UK 4-8, Six fabulously fluffy styles, </g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/ladies-fluffy-socks?variant=57828158931319</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85458GREEN-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1796920950</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:price>3.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-
-      <g:mpn>CX85458GREEN</g:mpn>
-
-      <g:brand>Feathers &amp; Fluff</g:brand>
-      <g:product_type>Socks</g:product_type>
-      <g:color>Green</g:color>
 
       <g:size>0</g:size>
       <g:size_type>regular</g:size_type>
@@ -48789,7 +48509,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CX81284</g:id>
       <g:item_group_id>15090028478839</g:item_group_id>
       <g:title>LED Lantern -4 Pack</g:title>
@@ -49153,7 +48873,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CX85761SNOW</g:id>
       <g:item_group_id>15526182879607</g:item_group_id>
       <g:title>LED Star and Snowflake Lights - Pack of 2 - Snowflake</g:title>
@@ -49626,64 +49346,6 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_1>Wedding Favours</g:custom_label_1>
       <g:custom_label_2>Accessories</g:custom_label_2>
       <g:custom_label_4>Wedding Favours</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85737</g:id>
-      <g:item_group_id>15405432799607</g:item_group_id>
-      <g:title>Lottie the Plush Sitting White Lamb</g:title>
-      <g:description>Let Lottie the Lamb brighten every adventure. With cloud‑soft white fleece, little floppy ears and a gently bobbled texture perfect for tiny hands, this cuddly lamb brings the warmth of the season wherever it goes. Whether joining outdoor picnics, make‑believe meadow play or offering comfort during quiet moments, Lottie adds a touch of spring joy to every day. </g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/lottie-the-plush-sitting-white-lamb-22-cm?variant=56827820573047</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85737-Lottie-Lamb-Plush-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625100</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85737-Lottie-Lamb-Plush-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625106</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85737-Lottie-Lamb-Plush-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625106</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85737-Lottie-Lamb-Plush-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625106</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85737-Lottie-Lamb-Plush-4-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625100</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>14.99 GBP</g:price>
-      <g:sale_price>7.49 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5063322094428</g:gtin>
-
-
-      <g:product_type>Toy</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-      <g:material>Fabric</g:material>
-
-      <g:product_length>190 mm </g:product_length>
-
-      <g:product_width>200 mm </g:product_width>
-
-      <g:product_height>200 mm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Accessories</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
     <item>
@@ -52006,64 +51668,6 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_1>Christmas Gifts</g:custom_label_1>
       <g:custom_label_2>Crafts</g:custom_label_2>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85736</g:id>
-      <g:item_group_id>15405432701303</g:item_group_id>
-      <g:title>Martin the Plush Sitting Light Brown Monkey</g:title>
-      <g:description>Meet Martin the Monkey, a super‑soft companion full of cheeky charm. With a fuzzy plush coat, a friendly stitched smile and long, cuddly arms perfect for hugging, Martin is ready to join children on every adventure. Whether swinging into imaginative jungle play, sitting snug during story time, or offering comfort when it’s needed most, this lovable monkey brings warmth and fun wherever it goes. And with its name stitched on the foot, it becomes an extra‑special friend little ones will treasure.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/martin-the-plush-sitting-light-brown-monkey-22-cm?variant=56827820474743</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85736-Martin-Plush-Monkey-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625026</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85736-Martin-Plush-Monkey-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625026</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85736-Martin-Plush-Monkey-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625026</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85736-Martin-Plush-Monkey-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625026</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85736-Martin-Plush-Monkey-4-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625026</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>14.99 GBP</g:price>
-      <g:sale_price>7.49 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5063322094411</g:gtin>
-
-
-      <g:product_type>Toy</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-      <g:material>Polyester</g:material>
-
-      <g:product_length>190 mm </g:product_length>
-
-      <g:product_width>200 mm </g:product_width>
-
-      <g:product_height>225 mm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Accessories</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
     <item>
@@ -56471,7 +56075,7 @@ Backing: 100% Polypropylene</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW81497-MooGoo-Cleansers-Soap-Bar-Buttermilk-Cancer-Research-UK-Online-Shop_1058b24f-948e-442a-8fc5-86e83dfcbae0_1024x1024.jpg?v=1719230318</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>5.99 GBP</g:price>
 
       <g:shipping>
@@ -72886,7 +72490,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>SHINEGARLAND</g:id>
       <g:item_group_id>15518619861367</g:item_group_id>
       <g:title>Rainbow Lei Garlands - 2</g:title>
@@ -73460,7 +73064,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CX86038</g:id>
       <g:item_group_id>15523969270135</g:item_group_id>
       <g:title>Red &amp; Green Hanging Christmas Tree Decoration</g:title>
@@ -75106,7 +74710,7 @@ LED
       <g:id>CX86041</g:id>
       <g:item_group_id>15523969532279</g:item_group_id>
       <g:title>Robin &amp; Mistletoe Hand Painted Snowglobe</g:title>
-      <g:description>Capture the beauty of a traditional Christmas with this Robin &amp; Mistletoe Hand Painted Snowglobe. Featuring a festive robin surrounded by seasonal details, a gentle shake sends glittering snow swirling through the scene. Hand-painted for added charm, it makes a wonderful decorative piece and a thoughtful Christmas gift.</g:description>
+      <g:description>Bring a touch of Christmas charm into your home with this beautifully hand-painted resin snowglobe, featuring a delightful robin and mistletoe design. Simply give the snowglobe a gentle shake to watch the snow swirl around inside. Perfect for decorating your mantelpiece, gifting to loved ones or adding to a treasured Christmas collection. To clean, gently wipe the exterior with a soft, damp cloth. Avoid harsh chemicals, abrasive cleaners and submerging in water.</g:description>
       <g:link>https://shop.cancerresearchuk.org/products/robin-mistletoe-hand-painted-snowglobe?variant=57355360534903</g:link>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86041-Hand-Painted-Resin-Snowglobe-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1786093087</g:image_link>
 
@@ -75143,8 +74747,11 @@ LED
 
 
 
+      <g:material>Polyresin</g:material>
 
+      <g:product_length>4.3 cm </g:product_length>
 
+      <g:product_width>4.3 cm </g:product_width>
 
       <g:product_height>7.5 cm </g:product_height>
 
@@ -76644,9 +76251,13 @@ Backing: 100% Polypropylene</g:material>
 
 
 
+      <g:material>Resin</g:material>
 
+      <g:product_length>17 cm </g:product_length>
 
+      <g:product_width>4 cm </g:product_width>
 
+      <g:product_height>16 cm </g:product_height>
 
       <g:custom_label_0>General Merchandise</g:custom_label_0>
       <g:custom_label_1>Christmas Gifts</g:custom_label_1>
@@ -83994,7 +83605,7 @@ Backing: 100% Polypropylene</g:material>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW40332-Royce-Jasmine-White-Bra-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1770924778</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/LW40332-Royce-Jasmine-White-Bra-4-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1770924803</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>30.00 GBP</g:price>
 
       <g:shipping>
@@ -101174,7 +100785,7 @@ LED
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX84641-Highland-Cow-Figurine-Sitting-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1755185362</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>5.99 GBP</g:price>
 
       <g:shipping>
@@ -109162,7 +108773,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>SU82402</g:id>
       <g:item_group_id>15351400431991</g:item_group_id>
       <g:title>The Great Stand Up To Cancer Bake Off 2025 Star Baker Apron</g:title>
@@ -109542,7 +109153,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>SU84829</g:id>
       <g:item_group_id>14902238052727</g:item_group_id>
       <g:title>The Great Stand Up To Cancer Bake Off 2026 Star Baker Tea Towels - Pack of 3</g:title>
@@ -121342,64 +120953,6 @@ Backing: TPE
       <g:custom_label_1>Wedding Favours</g:custom_label_1>
       <g:custom_label_2>Accessories</g:custom_label_2>
       <g:custom_label_4>Wedding Favours</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85738</g:id>
-      <g:item_group_id>15405432832375</g:item_group_id>
-      <g:title>William the Plush Sitting Brown Teddy Bear</g:title>
-      <g:description>Meet William the Bear, a timeless companion ready for every cuddle and childhood adventure. With soft, mocha‑brown fur, gently weighted paws and a traditional teddy‑style shape, William offers the perfect blend of comfort and nostalgia. </g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/william-the-plush-sitting-brown-teddy-bear-22-cm?variant=56827820605815</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85738-William-Brown-Bear-Plush-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625224</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85738-William-Brown-Bear-Plush-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625224</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85738-William-Brown-Bear-Plush-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625224</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85738-William-Brown-Bear-Plush-3-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625224</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85738-William-Brown-Bear-Plush-4-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772625204</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>14.99 GBP</g:price>
-      <g:sale_price>7.49 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5063322094442</g:gtin>
-
-
-      <g:product_type>Toy</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-      <g:material>Fabric</g:material>
-
-      <g:product_length>170 mm </g:product_length>
-
-      <g:product_width>220 mm </g:product_width>
-
-      <g:product_height>230 mm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Accessories</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
     <item>
