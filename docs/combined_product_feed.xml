@@ -44182,116 +44182,6 @@ Backing: 100% Polypropylene</g:material>
     </item>
   
     <item>
-      <g:id>CR85081</g:id>
-      <g:item_group_id>14950502334839</g:item_group_id>
-      <g:title>Highland Cow Teabag Tidy - Beige</g:title>
-      <g:description>Save your worktop from stains and splashes with this handy tea bag tidy. Designed for holding used tea bags neatly in one place, it’s a thoughtful little kitchen essential and an easy gift for tea lovers.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/highland-cow-tea-bag-tidy?variant=57077050245495</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85081-Highland-Cow-Face-Beige-Tea-Bag-Tidy-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1778225232</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.49 GBP</g:price>
-      <g:sale_price>1.29 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5034123850810</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Teabag Tidy</g:product_type>
-      <g:color>Beige</g:color>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-      <g:product_length>9.5 cm </g:product_length>
-
-      <g:product_width>12.5 cm </g:product_width>
-
-      <g:product_height>1.6 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85082</g:id>
-      <g:item_group_id>14950502334839</g:item_group_id>
-      <g:title>Highland Cow Teabag Tidy - Grey</g:title>
-      <g:description>Save your worktop from stains and splashes with this handy tea bag tidy. Designed for holding used tea bags neatly in one place, it’s a thoughtful little kitchen essential and an easy gift for tea lovers.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/highland-cow-tea-bag-tidy?variant=57077050278263</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85082-Highland-Cow-Face-Grey-Tea-Bag-Tidy-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1778225232</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.49 GBP</g:price>
-      <g:sale_price>1.29 GBP</g:sale_price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5034123850827</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Teabag Tidy</g:product_type>
-      <g:color>Grey</g:color>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-      <g:product_length>9.5 cm </g:product_length>
-
-      <g:product_width>12.5 cm </g:product_width>
-
-      <g:product_height>1.6 cm </g:product_height>
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
       <g:id>CR85077</g:id>
       <g:item_group_id>14950503383415</g:item_group_id>
       <g:title>Highland Cow Tote Bag - Beige</g:title>
@@ -47406,7 +47296,7 @@ Backing: 100% Polypropylene</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85458LBROWN-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1796920950</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>3.49 GBP</g:price>
 
       <g:shipping>
@@ -49238,7 +49128,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CX86046</g:id>
       <g:item_group_id>15523969728887</g:item_group_id>
       <g:title>LED Row of Christmas Cottages with Santa Flying Over</g:title>
@@ -49290,7 +49180,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CX85761SNOW</g:id>
       <g:item_group_id>15526182879607</g:item_group_id>
       <g:title>LED Star and Snowflake Lights - Pack of 2 - Snowflake</g:title>
@@ -54808,56 +54698,6 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_1>General Merchandise</g:custom_label_1>
       <g:custom_label_2>Accessories</g:custom_label_2>
       <g:custom_label_3>Winter Warmers</g:custom_label_3>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>SN85224</g:id>
-      <g:item_group_id>15554016969079</g:item_group_id>
-      <g:title>Mini Pumpkins Nest</g:title>
-      <g:description>Add autumnal tones to your home décor with this pack of 5 mini plush pumpkins. Each velvet pumpkin measures approximately 5.5 x 8 cm. Sink your teeth into our matching Halloween merch.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/pumpkin-nest?variant=57451547656567</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/SN85224-Mini-Pumpkin-Nest-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1789145016</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>3.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5025773800157</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Halloween Decorations</g:product_type>
-
-      <g:size>1</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Decorations</g:custom_label_2>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
@@ -62422,7 +62262,7 @@ Backing: 100% Polypropylene</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85776-Premier-20-Warm-White-3-Way-Lights-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1794826156</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.69 GBP</g:price>
       <g:sale_price>1.09 GBP</g:sale_price>
 
@@ -73543,7 +73383,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CX86035</g:id>
       <g:item_group_id>15523969007991</g:item_group_id>
       <g:title>Red &amp; Gold Sparkly Bow Christmas Tree Clip</g:title>
@@ -73647,7 +73487,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CX86036</g:id>
       <g:item_group_id>15523969073527</g:item_group_id>
       <g:title>Red &amp; Green Hanging Christmas Star Decoration</g:title>
@@ -109670,7 +109510,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>SU84829</g:id>
       <g:item_group_id>14902238052727</g:item_group_id>
       <g:title>The Great Stand Up To Cancer Bake Off 2026 Star Baker Tea Towels - Pack of 3</g:title>
@@ -109784,7 +109624,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>SU84831</g:id>
       <g:item_group_id>9520924033341</g:item_group_id>
       <g:google_product_category>7237</g:google_product_category>
@@ -121894,7 +121734,7 @@ Backing: TPE
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CD85598-Winter-On-The-Farm-Pack-of-10-Christmas-Cards-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1786374592</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>3.49 GBP</g:price>
       <g:sale_price>1.69 GBP</g:sale_price>
 
