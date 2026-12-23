@@ -4499,7 +4499,7 @@ Ground sheet: 100% Polyethylene
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85731-Beatrice-Bunny-Plush-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772627435</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85731-Beatrice-Bunny-Plush-4-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1772627435</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>15.99 GBP</g:price>
       <g:sale_price>7.99 GBP</g:sale_price>
 
@@ -4593,56 +4593,6 @@ Ground sheet: 100% Polyethylene
       <g:custom_label_1>Christmas Cards</g:custom_label_1>
       <g:custom_label_2>Cards</g:custom_label_2>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85176</g:id>
-      <g:item_group_id>15019197661559</g:item_group_id>
-      <g:title>Bee Hand and Lip Cream Set</g:title>
-      <g:description>Soothe and restore dry, cracked skin with this beautifully formulated hand cream and hydrating lip care duo, both delicately scented with a fresh linen fragrance. Enriched with nourishing ingredients, this set helps to soften, protect and lock in lasting moisture, leaving skin feeling smooth, comforted and subtly refreshed throughout the day. Elegantly presented in a charming gift box adorned with cheerful yellow florals and sweet bee illustrations, this set brings a touch of warmth and summer joy.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/bee-hand-and-lip?variant=55339951522167</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85176-Bee-Print-Hand-and-Lip-Set-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1782144140</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>3.99 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5034123851763</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Skincare Pack</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Accessories</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
     <item>
@@ -4756,7 +4706,7 @@ Ground sheet: 100% Polyethylene
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR83090_Purple_plaque_featuring_bee_design._1024x1024.jpg?v=1757884629</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>3.99 GBP</g:price>
       <g:sale_price>1.99 GBP</g:sale_price>
 
@@ -5976,56 +5926,6 @@ Ground sheet: 100% Polyethylene
       <g:custom_label_0>General Merchandise</g:custom_label_0>
       <g:custom_label_1>General Merchandise</g:custom_label_1>
       <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CR85167</g:id>
-      <g:item_group_id>15499644371319</g:item_group_id>
-      <g:title>Bee Print Trainer Socks</g:title>
-      <g:description>Add a touch of nature to your everyday activewear with these trainer socks, finished in delicate bee print designs. Ideal for low-cut trainers, they offer a comfortable, breathable fit whether you’re at the gym, out walking or on your feet all day. Features:  3 x ladies short socks socks, One size: 4-8, Assorted mix, </g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/bee-print-trainer-socks?variant=57193919545719</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR85167-Ladies-Assorted-Bee-Trainer-Socks-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1784646279</g:image_link>
-
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.99 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>3.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>6.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>8033330000000</g:gtin>
-
-
-      <g:brand>Cancer Research UK</g:brand>
-      <g:product_type>Socks</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>General Merchandise</g:custom_label_1>
-      <g:custom_label_2>Clothing</g:custom_label_2>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
@@ -20617,7 +20517,7 @@ Lining 100% Cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85760-11cm-Christmas-Bears-with-Antlers-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1793364482</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>2.99 GBP</g:price>
       <g:sale_price>2.09 GBP</g:sale_price>
 
@@ -21657,7 +21557,7 @@ Lining 100% Cotton</g:material>
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85563-Christmas-Market-Jigsaw-Puzzle-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1790844154</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>7.99 GBP</g:price>
       <g:sale_price>5.59 GBP</g:sale_price>
 
@@ -21921,7 +21821,7 @@ Lining 100% Cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85980-Christmas-Stud-Earrings-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1791383540</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.49 GBP</g:price>
       <g:sale_price>1.09 GBP</g:sale_price>
 
@@ -22337,7 +22237,7 @@ Lining 100% Cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85939-Christmas-Food-Platters-Set-of-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1787671623</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.99 GBP</g:price>
       <g:sale_price>1.39 GBP</g:sale_price>
 
@@ -24201,7 +24101,7 @@ Lining 100% Cotton</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX84395-Tree-Hairclips-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1756379526</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.49 GBP</g:price>
       <g:sale_price>1.09 GBP</g:sale_price>
 
@@ -27945,7 +27845,7 @@ Lining 100% Cotton</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CR85510</g:id>
       <g:item_group_id>15391673483639</g:item_group_id>
       <g:title>Cygnet Knitting Needle - K/P 30cmx4.00mm</g:title>
@@ -28681,7 +28581,7 @@ Lining 100% Cotton</g:material>
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CR30596</g:id>
       <g:item_group_id>9520814031165</g:item_group_id>
       <g:google_product_category>2669</g:google_product_category>
@@ -28692,7 +28592,7 @@ Lining 100% Cotton</g:material>
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR30588-Cygnet-Pato-Everyday-DK-Knitting-Yarn-Royal-990-Cancer-Research-UK-Online-Shop_d88b160c-9d93-41d9-aaeb-f87dd38bd876_1024x1024.jpg?v=1771587041</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>2.69 GBP</g:price>
 
       <g:shipping>
@@ -31508,7 +31408,7 @@ Lining 100% Cotton</g:material>
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX83869-Dinky-Dachshund-Doorstop-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1758879167</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>8.99 GBP</g:price>
       <g:sale_price>4.99 GBP</g:sale_price>
 
@@ -33001,7 +32901,7 @@ Ground Sheet: 100% Polyethylene
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR79704-Easter-Range-Sequin-Egg-Decorations-4pk-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1770133837</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.99 GBP</g:price>
       <g:sale_price>1.00 GBP</g:sale_price>
 
@@ -33054,7 +32954,7 @@ Ground Sheet: 100% Polyethylene
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR79699-Easter-Egg-Felt-Bag-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1770134940</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.99 GBP</g:price>
       <g:sale_price>1.00 GBP</g:sale_price>
 
@@ -35736,7 +35636,7 @@ Backing: TPE
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR79693-Easter-Egg-Felt-Chicken-Basket-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1770141319</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.99 GBP</g:price>
       <g:sale_price>1.00 GBP</g:sale_price>
 
@@ -38134,7 +38034,7 @@ Lining: 92% Modal/ 8% elastane</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CC85931-Foliage-Christmas-Crackers-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1786464101</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>6.99 GBP</g:price>
       <g:sale_price>5.59 GBP</g:sale_price>
 
@@ -40879,7 +40779,7 @@ LED
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CR79703-Easter-Range-1.3m-Happy-Easter-Felt-Garland-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1770140602</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.99 GBP</g:price>
       <g:sale_price>1.00 GBP</g:sale_price>
 
@@ -44337,59 +44237,6 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_0>General Merchandise</g:custom_label_0>
       <g:custom_label_1>Christmas Gifts</g:custom_label_1>
       <g:custom_label_2>Homeware</g:custom_label_2>
-      <g:custom_label_4>Core (Christmas)</g:custom_label_4>
-    </item>
-  
-    <item>
-      <g:id>CW81823HOHOHO</g:id>
-      <g:item_group_id>14669213303159</g:item_group_id>
-      <g:google_product_category>2816</g:google_product_category>
-      <g:title>Ho Ho Ho Festive Fun Recyclable 2m Kraft Christmas Wrapping Paper</g:title>
-      <g:description>Bring a little fun to your gift wrapping with this Festive Fun range of fully recyclable kraft paper gift wrap. Three wrapping paper designs, sold separately, are available, along with co-ordinating gift tags and accessories. This design shows a red print background with 'ho ho ho' lettering. 2m length and fully recyclable.</g:description>
-      <g:link>https://shop.cancerresearchuk.org/products/ho-ho-ho-festive-fun-recyclable-2m-kraft-christmas-wrapping-paper?variant=53471961907575</g:link>
-      <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81823HOHOHO-2m-Kraft-Christmas-Wrapping-Paper-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1728634482</g:image_link>
-
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81823-Festive-Fun-Trees-Wrapping-Paper-Lifestyle-Cancer-Research-UK-Online-Shop_e69f6357-9109-43f6-a097-0272905f1e4c_1024x1024.jpg?v=1729512973</g:additional_image_link>
-      <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CW81823-Ho-Ho-Ho-Wrapping-Paper-Lifestyle-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1729513012</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:price>1.49 GBP</g:price>
-
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Standard</g:service>
-        <g:price>4.99 GBP</g:price>
-      </g:shipping>
-      <g:shipping>
-        <g:country>GB</g:country>
-        <g:service>Next Working Day</g:service>
-        <g:price>7.99 GBP</g:price>
-      </g:shipping>
-      <g:free_shipping_threshold>
-        <g:country>GB</g:country>
-        <g:price_threshold>50.00 GBP</g:price_threshold>
-      </g:free_shipping_threshold>
-
-      <g:ships_from_country>GB</g:ships_from_country>
-      <g:gtin>5012213566070</g:gtin>
-
-
-      <g:brand>Giftmaker</g:brand>
-      <g:product_type>Christmas Wrapping Paper</g:product_type>
-
-      <g:size>0</g:size>
-      <g:size_type>regular</g:size_type>
-      <g:size_system>UK</g:size_system>
-
-
-
-
-
-
-
-      <g:custom_label_0>General Merchandise</g:custom_label_0>
-      <g:custom_label_1>Christmas Giftbags and Wraps</g:custom_label_1>
-      <g:custom_label_2>Giftbags and Wraps</g:custom_label_2>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
@@ -49029,7 +48876,7 @@ Backing: 100% Polypropylene</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX86042-LED-Light-Up-Wooden-House-in-Snow-Scene-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1786034050</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>19.99 GBP</g:price>
       <g:sale_price>13.99 GBP</g:sale_price>
 
@@ -49180,7 +49027,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CX85761SNOW</g:id>
       <g:item_group_id>15526182879607</g:item_group_id>
       <g:title>LED Star and Snowflake Lights - Pack of 2 - Snowflake</g:title>
@@ -49391,7 +49238,7 @@ Backing: 100% Polypropylene</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CD85610</g:id>
       <g:item_group_id>15520897237367</g:item_group_id>
       <g:google_product_category>95</g:google_product_category>
@@ -53396,7 +53243,7 @@ Backing: 100% Polypropylene</g:material>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CD83924-Melchoir-Caspar-Balthazar-Christmas-Cards-Lifestyle-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1755185414</g:additional_image_link>
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CD83924-Melchoir-Caspar-Balthazar-Christmas-Cards-Lifestyle-2-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1776080027</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>6.49 GBP</g:price>
       <g:sale_price>3.25 GBP</g:sale_price>
 
@@ -73487,7 +73334,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>CX86036</g:id>
       <g:item_group_id>15523969073527</g:item_group_id>
       <g:title>Red &amp; Green Hanging Christmas Star Decoration</g:title>
@@ -73645,7 +73492,7 @@ Blue: 80% polyester/20% cotton</g:material>
       <g:custom_label_4>Core (Christmas)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CX86039</g:id>
       <g:item_group_id>15523969335671</g:item_group_id>
       <g:title>Red &amp; Green Swirl Bauble</g:title>
@@ -75261,7 +75108,7 @@ LED
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX81322-Advent-Candle-Robin-Group-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1734683064</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>4.99 GBP</g:price>
       <g:sale_price>2.49 GBP</g:sale_price>
 
@@ -76678,7 +76525,7 @@ Backing: 100% Polypropylene</g:material>
       <g:image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX85798-1-Robins-Appear-Small-Remembrance-Stone-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1784907520</g:image_link>
 
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>7.99 GBP</g:price>
       <g:sale_price>5.59 GBP</g:sale_price>
 
@@ -101829,7 +101676,7 @@ LED
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CX81812-Christmas-Novelty-Glasses-Snowman-Lifestyle-2048x2048-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1787827059</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>1.49 GBP</g:price>
       <g:sale_price>1.09 GBP</g:sale_price>
 
@@ -109624,7 +109471,7 @@ LED
       <g:custom_label_4>Stand Up To Cancer</g:custom_label_4>
     </item>
   
-<item>
+    <item>
       <g:id>SU84831</g:id>
       <g:item_group_id>9520924033341</g:item_group_id>
       <g:google_product_category>7237</g:google_product_category>
@@ -109788,7 +109635,7 @@ LED
       <g:custom_label_4>Core (Non-Seasonal)</g:custom_label_4>
     </item>
   
-    <item>
+<item>
       <g:id>CR85702</g:id>
       <g:item_group_id>15391333908855</g:item_group_id>
       <g:title>The Snail is Slow but Never Late</g:title>
@@ -122202,7 +122049,7 @@ Backing: TPE
 
       <g:additional_image_link>https://shop.cancerresearchuk.org/cdn/shop/files/CD83940-Winter-Wildlife-Wreath-Christmas-Cards-Lifestyle-1-Cancer-Research-UK-Online-Shop_1024x1024.jpg?v=1755185422</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>3.49 GBP</g:price>
       <g:sale_price>1.69 GBP</g:sale_price>
 
